@@ -1,6 +1,6 @@
 # Drip Witness · 點滴見證人
 
-*© 2026-12-14 Han Yu (Heidi) Wang · MIT License · Simulation only — not for patient care · 僅為模擬，不可用於病人照護*
+*© 2026-12-14 Han Yu (Heidi) Wang · All rights reserved · Simulation only — not for patient care · 僅為模擬，不可用於病人照護*
 
 ## What I built
 Some IV pumps can give the wrong dose while the screen still looks normal and no alarm sounds. I built a simulated second check that doesn't trust the screen: it weighs the IV bag, notices changes nobody at the bedside made, and turns recall notices into plain "do this now" cards.
@@ -37,3 +37,13 @@ I worked as a nurse and have hung these bags myself. Next, I want to test the id
 **Contact · 聯絡：** please use this repo's **Discussions** tab · 請到本專案的 **Discussions** 留言。
 
 **Credits · 致謝：** ideas for the failure types came from public U.S. FDA recall notices (summarized in my own words); built with NumPy and Matplotlib. · 故障類型的想法來自美國 FDA 公開召回公告（以我自己的話整理）；使用 NumPy 與 Matplotlib。
+
+---
+
+**Proof of authorship · 作者證明**
+On 2026-12-15 the full private project had this fingerprint. It reveals nothing about the work, but proves I had this exact version on this date. · 2026-12-15 時，完整私人專案的「數位指紋」如下。它不透露任何內容，但能證明我在這一天就擁有這個版本。
+
+```
+private commit: 98f9f3dffa35342dd96c7483223f9ac5bcd15b04
+SHA-256 of "git archive --format=tar 98f9f3dffa35342dd96c7483223f9ac5bcd15b04": 0dd9fb58a2c8db9f4d415b95acdba3e197c206c987059bc5c936b06c53f06f1c
+```
